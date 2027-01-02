@@ -19,3 +19,13 @@ exam*/
 /exam_*.pdf
 /*試験*.tex
 /*試験*.pdf
+
+# 2027-01-02：教科書・問題集の問題文を含むソースは公開しない（控えは fund-math-b-teaching/site-src）
+*.tex
+*.sty
+*.yaml
+lecture/
+solutions/ch*_renshu_p87.pdf
+solutions/ch*_renshu_p100.pdf
+solutions/ch*_renshu_p111.pdf
+solutions/ch*_renshu_p124.pdf
